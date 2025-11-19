@@ -1,0 +1,253 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Estilo base */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffaf0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Encabezado */
+header {
+    background-color: #ffccdd;
+    padding: 25px;
+    width: 98%;
+    text-transform: uppercase;
+    display: block;
+}
+
+
+.menu {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: block;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    color: #000000;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #fffdfc;
+    display: flex;
+    font-weight: 600;
+}
+.menu .navbar ul li a:hover {
+color: #ce967b;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 50px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+/* Navegación */
+nav li {
+    display: inline-block;
+    margin: 0 1em;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    background-color: #ffe4ec;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #ffb6c1;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0.5em;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 0.7em 1.5em;
+    background-color: #ff6699;
+    color: white;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #cc3366;
+    transform: scale(1.05);
+}
+
+/* Centrado general */
+main, section, article, form {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Títulos y subtítulos */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* Imágenes */
+img {
+    display: block;
+    margin: 1em auto;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Lista de valores */
+.valores ul {
+    padding: 0;
+    list-style: none;
+    margin-top: 1em;
+}
+
+.valores li {
+    display: inline-block;
+    margin: 0.5em;
+    padding: 0.5em 1em;
+    background-color: #ffeeee;
+    border-radius: 10px;
+}
+
+/* Productos y galería */
+.productos,
+.imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    margin-top: 2em;
+}
+
+.productos article,
+.imagenes img {
+    flex: 1 1 250px;
+    max-width: 250px;
+}
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    margin-top: 2em;
+}
+
+.galeria img {
+    width: 200px;           /* Fuerza tamaño uniforme */
+    height: 200px;          /* Altura igual para todos */
+    object-fit: cover;      /* Corta para mantener proporción */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.05); /* Efecto de zoom al pasar el mouse */
+}
+
+/* Formulario */
+form {
+    background-color: #fff0f5;
+    padding: 2em;
+    border-radius: 12px;
+}
+
+form label,
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    margin: 0.5em auto;
+}
+
+
+footer {
+    width: 100vw; /* 100% del ancho visible */
+    align-self: stretch; /* fuerza a ocupar todo si está dentro de flex */
+    background-color: #eee;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    background-color: #ff6699;
+    color: white;
+    border: none;
+    padding: 0.7em 1.5em;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 1em auto;
+}
+
+button:hover {
+    background-color: #cc3366;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .productos article, .imagenes img {
+        flex: 1 1 100%;
+    }
+}
